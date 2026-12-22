@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>魔塔50层</title>
+    <script type="module" crossorigin src="./assets/index-Bj77np3H.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-9N85SHgx.css">
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <h1>魔塔50层</h1>
+        <p id="bridge-status">正在检测眼镜连接…</p>
+      </header>
+      <canvas id="preview" width="576" height="288"></canvas>
+      <p class="hint">眼镜：滑动选方向 · 单击前进/确认 · 长按菜单/返回 · 双击退出<br/>手机：方向键/WASD · 点击地图自动走 · 空格确认</p>
+      <div class="pad">
+        <span></span><button data-dir="0">↑</button><span></span>
+        <button data-dir="3">←</button><button id="btn-tap">确认</button><button data-dir="1">→</button>
+        <span></span><button data-dir="2">↓</button><span></span>
+      </div>
+      <div class="row">
+        <button id="btn-scroll-up">滑动↑</button>
+        <button id="btn-scroll-down">滑动↓</button>
+        <button id="btn-menu">菜单/返回</button>
+        <button id="btn-restart">重新开始</button>
+      </div>
+      <p id="app-log" class="log"></p>
+    </div>
+  </body>
+</html>
