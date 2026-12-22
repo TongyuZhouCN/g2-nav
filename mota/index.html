@@ -1,33 +1,36 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh">
   <head>
-    <meta charset="utf-8">
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>魔塔50层 v0.3.0</title>
-    <script type="module" crossorigin src="./assets/index-BZJxroIY.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-9N85SHgx.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b0f14" />
+    <title>魔塔50层 v0.4.0</title>
+    <script type="module" crossorigin src="./assets/index-InhUdK9q.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BEokiWd1.css">
   </head>
   <body>
-    <div id="app">
-      <header>
-        <h1>魔塔50层 v0.3.0</h1>
-        <p id="bridge-status">v0.3.0 正在检测眼镜连接…</p>
-      </header>
-      <canvas id="preview" width="576" height="288"></canvas>
-      <p class="hint">眼镜：滑动选方向 · 单击前进/确认 · 长按菜单/返回 · 双击退出<br/>手机：方向键/WASD · 点击地图自动走 · 空格确认</p>
-      <div class="pad">
-        <span></span><button data-dir="0">↑</button><span></span>
-        <button data-dir="3">←</button><button id="btn-tap">确认</button><button data-dir="1">→</button>
-        <span></span><button data-dir="2">↓</button><span></span>
-      </div>
-      <div class="row">
-        <button id="btn-scroll-up">滑动↑</button>
-        <button id="btn-scroll-down">滑动↓</button>
-        <button id="btn-menu">菜单/返回</button>
-        <button id="btn-restart">重新开始</button>
-      </div>
-      <p id="app-log" class="log"></p>
-    </div>
+    <header>
+      <h1 id="title">魔塔50层 v0.4.0</h1>
+      <button id="btnLang">EN</button>
+    </header>
+
+    <section class="card">
+      <div class="cap"><span id="previewTitle">眼镜画面</span> <span id="glassesState"></span></div>
+      <canvas id="preview"></canvas>
+      <div id="screenTitle" class="cap"></div>
+      <div id="actions"></div>
+      <p id="err" class="muted"></p>
+    </section>
+
+    <details id="rulesBox" class="card">
+      <summary id="rulesTitle">游戏规则</summary>
+      <ol id="rules"></ol>
+    </details>
+
+    <section class="card" id="logCard">
+      <div class="cap" id="logTitle">记录</div>
+      <ul id="log"></ul>
+    </section>
+
   </body>
 </html>
